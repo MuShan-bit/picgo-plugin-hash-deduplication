@@ -1,6 +1,6 @@
 {
   "name": "picgo-plugin-hash-deduplication",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "PicGo uploader plugin with SHA-256 content-based cross-device deduplication for GitHub, Aliyun OSS, and Tencent Cloud COS",
   "author": {
     "name": "MuShan"
