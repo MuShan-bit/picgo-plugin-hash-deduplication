@@ -1,0 +1,64 @@
+{
+  "name": "picgo-plugin-hash-deduplication",
+  "version": "1.0.0",
+  "description": "PicGo uploader plugin with SHA-256 content-based cross-device deduplication for GitHub, Aliyun OSS, and Tencent Cloud COS",
+  "author": {
+    "name": "MuShan"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MuShan-bit/picgo-plugin-hash-deduplication.git"
+  },
+  "homepage": "https://github.com/MuShan-bit/picgo-plugin-hash-deduplication#readme",
+  "bugs": {
+    "url": "https://github.com/MuShan-bit/picgo-plugin-hash-deduplication/issues"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "README.zh-CN.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:integration": "RUN_GITHUB_INTEGRATION=1 vitest run tests/integration",
+    "prepublishOnly": "npm run clean && npm run typecheck && npm run build && npm test"
+  },
+  "keywords": [
+    "picgo",
+    "picgo-plugin",
+    "picgo-gui-plugin",
+    "github",
+    "aliyun-oss",
+    "tencent-cos",
+    "oss",
+    "cos",
+    "deduplication",
+    "sha256",
+    "image-hosting"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "license": "MIT",
+  "peerDependencies": {
+    "picgo": ">=1.5.0"
+  },
+  "peerDependenciesMeta": {
+    "picgo": {
+      "optional": true
+    }
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "picgo": "^1.5.8",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
